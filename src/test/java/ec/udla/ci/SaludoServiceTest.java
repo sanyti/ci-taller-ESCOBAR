@@ -10,7 +10,7 @@ class SaludoServiceTest {
 
     @Test
     void saludaConNombre() {
-     assertEquals("Hola Ana", service.saludar("Ana"));
+     assertEquals("Hola, Ana", service.saludar("Ana"));
     }
 
     @Test
